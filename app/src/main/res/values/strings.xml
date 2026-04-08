@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Auntenticastion 2</string>
+    <string name="full_name">FULL NAME</string>
+    <string name="email">EMAIL</string>
+    <string name="password">PASSWORD</string>
+    <string name="confirm_password">CONFIRM PASSWORD</string>
+</resources>
